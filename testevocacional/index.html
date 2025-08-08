@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script src="script.js"></script>
+<style>
+body {
+  background-color: rgb(154, 181, 190);
+  font-family: Arial;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  background-color: rgb(235, 191, 198);
+  padding: 20px;
+  margin: 0;
+  border-bottom: 5px solid white;
+}
+
+p {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 18px;
+}
+
+form {
+  width: 80%;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 20px;
+}
+
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  font-size: 16px;
+  background-color: white;
+}
+
+select:focus {
+  outline: none;
+  border-color: pink;
+}
+#resultado {
+  width: 80%;
+  margin: 30px auto 50px;
+  padding: 25px;
+  background-color: white; 
+  border-left: 6px solid pink;
+  border-radius: 12px;
+  font-size: 18px;
+  color: black;  
+}
+
+button {
+  display: block;
+  margin: 30px auto 10px auto;
+  padding: 12px 30px;
+  font-size: 18px;
+  background-color: pink;
+  color: white;
+  border: none;
+  border-radius: 12px;
+}
+</style>
+<h1>TESTE VOCACIONAL</h1>
+
+<p>Parte 1: Interesses Pessoais
+Escolha a alternativa que mais se aproxima do que você gosta de fazer.
+</p>
+<form action="/action_page.php">
+  <label for="etapa1"></label>
+  <select name="etapa1" id="etapa1">
+    <option value="invalido" disabled selected>1 - No seu tempo livre, qual atividade você prefere?</option>
+    <option value="a">a) Resolver problemas ou quebra-cabeças (ex.: jogos de lógica, sudoku)</option>
+    <option value="b">b) Criar algo novo (ex.: desenhar, escrever, cozinhar)</option>
+    <option value="c">c) Ajudar outras pessoas (ex.: ouvir amigos, voluntariar)</option>
+    <option value="d">d) Explorar a natureza ou aprender sobre o meio ambiente</option>
+    <option value="e">e) Organizar eventos, liderar grupos ou planejar atividades
+</option>
+  </select>
+  <br><br>
+ </form>
+  
+  <form action="/action_page.php">
+  <label for="etapa2"></label>
+  <select name="etapa2" id="etapa2">
+    <option value="invalido" disabled selected>2 - Qual tipo de projeto escolar você mais gosta?</option>
+    <option value="a">a) Pesquisas científicas ou experimentos</option>
+    <option value="b">b) Apresentações criativas (ex.: teatro, vídeos, artes)</option>
+    <option value="c">c) Trabalhos em grupo que envolvem ajudar os outros</option>
+    <option value="d">d) Projetos sobre história, cultura ou sociedade</option>
+    <option value="e">e) Planejamento de eventos ou feiras escolares
+</option>
+  </select>
+     <br><br>
+ 
+ 
+</form>
+  <form action="/action_page.php">
+  <label for="etapa3"></label>
+  <select name="etapa3" id="etapa3">
+    <option value="invalido" disabled selected>3 - Se pudesse escolher uma matéria para estudar mais profundamente, qual seria?</option>
+    <option value="a">a) Matemática ou Física</option>
+    <option value="b">b) Artes ou Literatura</option>
+    <option value="c">c) Psicologia ou Sociologia</option>
+    <option value="d">d) Biologia ou Geografia</option>
+    <option value="e">e) Administração ou Economia
+</option>
+  </select>
+     <br><br>
+ 
+ 
+</form>
+  
+ 
+  <form action="/action_page.php">
+  <label for="etapa4"></label>
+  <select name="etapa4" id="etap4">
+    <option value="invalido" disabled selected>4 - Qual dessas atividades você acha mais interessante?</option>
+    <option value="a">a)Programar ou construir algo técnico (ex.: robôs, sites)</option>
+    <option value="b">b)Escrever histórias, poesias ou criar campanhas publicitárias</option>
+    <option value="c">c)Trabalhar com saúde ou bem-estar (ex.: primeiros socorros, terapia)</option>
+    <option value="d">d)Estudar o comportamento animal ou mudanças climáticas</option>
+    <option value="e">e)Gerenciar projetos ou negociar acordos
+</option>
+  </select>
+     <br><br>
+ </form>
+  <p>Parte 2: Habilidades e Competências
+Escolha a alternativa que melhor reflete suas habilidades ou o que você acha que faz bem.</p>
+
+<form action="/action_page.php">
+  <label for="etapa5"></label>
+  <select name="etapa5" id="etapa4">
+    <option value="invalido" disabled selected>5- Qual dessas habilidades você considera mais forte em você?</option>
+    <option value="a">a) Resolver problemas lógicos ou matemáticos</option>
+    <option value="b">b) Expressar ideias de forma criativa (escrita, desenho, fala)</option>
+    <option value="c">c) Entender e apoiar as emoções das pessoas</option>
+    <option value="d">d) Explorar a natureza ou aprender sobre o meio ambiente</option>
+    <option value="e">e) Organizar tarefas ou liderar equipes
+</option>
+  </select>
+  <br><br>
+ 
+</form>
+  
+  <form action="/action_page.php">
+  <label for="etapa6"></label>
+  <select name="etapa6" id="etapa6">
+    <option value="invalido" disabled selected>6- Em um trabalho em grupo, qual papel você geralmente assume?</option>
+    <option value="a">a) O que analisa os dados e propõe soluções</option>
+    <option value="b">b) O que traz ideias criativas ou faz o design</option>
+    <option value="c">c) O que motiva o grupo e mantém todos unidos</option>
+    <option value="d">d) O que pesquisa e organiza as informações</option>
+    <option value="e">e) O que coordena o grupo e define prazos
+</option>
+  </select>
+     <br><br>
+ 
+ 
+</form>
+  <form action="/action_page.php">
+  <label for="etapa7"></label>
+  <select name="invalido" id="etapa7">
+    <option value="invalido" disabled selected>7 - O que você mais valoriza em uma profissão?</option>
+    <option value="a">a) Resolver desafios complexos</option>
+    <option value="b">b) Ser criativo e inovador</option>
+    <option value="c">c) Fazer a diferença na vida das pessoas</option>
+    <option value="d">d) Contribuir para um mundo mais sustentável</option>
+    <option value="e">e) Ter estabilidade financeira ou liderança
+</option>
+  </select>
+     <br><br>
+ 
+ 
+</form>
+  
+  <p>Parte 3: Valores e Objetivos
+Escolha a alternativa que mais reflete o que é importante para você em uma carreira.</p>
+
+ 
+  <form action="/action_page.php">
+  <label for="etapa8"></label>
+  <select name="etapa8" id="etap8">
+    <option value="invalido" disabled selected>8 - Qual dessas situações você se sente mais confortável?</option>
+    <option value="a">a) Trabalhar com números ou tecnologia</option>
+    <option value="b">b) Criar algo visual ou artístico</option>
+    <option value="c">c) Conversar e ajudar pessoas com problemas</option>
+    <option value="d">d) Estudar o meio ambiente ou fenômenos naturais</option>
+    <option value="e">e) Planejar e executar projetos
+</option>
+  </select>
+     <br><br>
+ </form>
+
+  <form action="/action_page.php">
+  <label for="etapa9"></label>
+  <select name="etapa9" id="etap9">
+    <option value="invalido" disabled selected>9 - Qual ambiente de trabalho você prefere?</option>
+    <option value="a">a) Laboratório, escritório técnico ou com tecnologia</option>
+    <option value="b">b) Estúdio, agência criativa ou espaços culturais</option>
+    <option value="c">c) Hospital, escola ou ONGs</option>
+    <option value="d">d) Campo, fazenda ou centros de pesquisa ambiental</option>
+    <option value="e">e) Escritório corporativo ou eventos
+</option>
+  </select>
+     <br><br>
+ </form>
+
+  <form action="/action_page.php">
+  <label for="etapa10"></label>
+  <select name="etapa10" id="etap10">
+    <option value="invalido" disabled selected>10 - Onde você se imagina daqui a 10 anos?</option>
+    <option value="a">a) Desenvolvendo novas tecnologias ou soluções científicas</option>
+    <option value="b">b) Criando conteúdo, como filmes, livros ou designs</option>
+    <option value="c">c) Trabalhando diretamente com pessoas, como médico ou professor</option>
+    <option value="d">d) Protegendo o meio ambiente ou estudando a natureza</option>
+    <option value="e">e) Gerenciando uma empresa ou liderando projetos
+</option>
+  </select>
+     <br><br>
+ </form>
+
+<button onclick="lerSelects()">Ver Resultado</button>
+
+<div id="resultado"></div>
+</body>
+</html>
